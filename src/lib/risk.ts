@@ -1,0 +1,1 @@
+export function detectRisk(t:string):'none'|'ask'|'high'{ t=t.toLowerCase(); const high=/(me matar|tirar minha vida|overdose|morrer agora|adeus|suicidio|suicídio|acabar com tudo)/; const ask=/(morrer|morte|sumir|desistir|não aguento|nao aguento|dor demais)/; if(high.test(t))return'high'; if(ask.test(t))return'ask'; return'none' }

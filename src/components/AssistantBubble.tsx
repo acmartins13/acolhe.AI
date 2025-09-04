@@ -1,0 +1,1 @@
+export default function AssistantBubble({children}:{children:React.ReactNode}){ return <div className='max-w-[80%] bg-indigo-50 border border-indigo-100 rounded-2xl px-4 py-3 text-slate-800'>{children}</div> }
